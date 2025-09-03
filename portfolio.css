@@ -1,0 +1,81 @@
+*{
+    margin: 0;
+    font-family:Arial;
+    border: border-box;
+}
+html{
+    scroll-behavior: smooth;
+}
+
+.portfolio {
+    display: flex;
+    height:60px;
+    background-color: black;
+    justify-content: space-between;
+    color:white;
+    align-items: center; 
+}
+.porfolio1{
+       display:flex;
+       justify-content: flex-start;
+       margin-left: 40px;
+}
+.porfolio2{
+    display:flex;
+    height: 60px;
+    justify-content: space-between;
+}
+.Home {
+    display: inline-block;
+    justify-content: space-between;
+}
+.Skills {
+  display:inline-block;
+  justify-content: space-evenly;
+}
+.Projects {
+    display:inline-block;
+    justify-content: space-evenly;
+}
+.Contact {
+    display:inline-block;
+    justify-content: space-evenly;
+}
+.Download {
+    display:inline-block;
+    justify-content: space-evenly;
+}
+.border{
+    margin: 5px;
+    padding: 5px;
+    border:transparent
+}
+.border :hover{
+     transition:0s;
+     text-decoration: underline solid 2px rgb(69, 69, 108);
+     
+}
+.homediv{
+    height: 800px;
+    background:pink;
+    color:white;
+}
+a{
+    text-decoration: none;
+    color: white;
+}
+.skillsdiv{
+    height:800px;
+    background-color:pink;
+    color:white;
+}
+.projectdiv{
+    height: 800px;
+    background-color: pink;
+    color:white;
+}
+.contactdiv{
+    height: 800px;
+    background-color: pink;
+    color:white;
+}
