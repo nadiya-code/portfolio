@@ -8,6 +8,7 @@ html{
 }
 
 .portfolio {
+    width: 100%;
     display: flex;
     height:60px;
     background-color: black;
@@ -65,12 +66,10 @@ a{
     color: white;
 }
 .skillsdiv{
-    height:800px;
     background-color:pink;
     color:white;
 }
 .projectdiv{
-    height: 800px;
     background-color: pink;
     color:white;
 }
@@ -78,4 +77,37 @@ a{
     height: 800px;
     background-color: pink;
     color:white;
+}
+.web{
+    display: flex;
+    flex-direction: column;
+    color:white
+}
+.technologies{
+    display: flex;
+    flex-direction: row;
+    color:white
+}
+.language{
+    display: flex;
+    flex-direction: column;
+}
+.Languages{
+    display: flex;
+    flex-direction: row;
+}
+.html img{
+    width: 100px;
+    height: 100px;
+    margin: 20px;
+    border: 2px solid white;
+    border-radius: 10px;
+}
+.css img ,.js img, .react img, .python img, .nodejs img,.cpp img{
+    width: 100px;
+    height: 100px;
+    margin: 20px;
+    background-color: white;
+    border: 2px solid white;
+    border-radius: 10px;
 }
