@@ -15,6 +15,7 @@ html{
     justify-content: space-between;
     color:white;
     align-items: center; 
+    position: fixed;
 }
 .porfolio1{
        display:flex;
@@ -27,6 +28,10 @@ html{
     justify-content: space-between;
 }
 .Home {
+    display: inline-block;
+    justify-content: space-between;
+}
+.services {
     display: inline-block;
     justify-content: space-between;
 }
@@ -69,12 +74,15 @@ a{
     background-color:pink;
     color:white;
 }
+.servicesdiv{
+    background-color:pink;
+    color:white;
+}
 .projectdiv{
     background-color: pink;
     color:white;
 }
 .contactdiv{
-    height: 800px;
     background-color: pink;
     color:white;
 }
@@ -110,4 +118,9 @@ a{
     background-color: white;
     border: 2px solid white;
     border-radius: 10px;
+}
+.amazon-clone{
+    display: flex;
+    flex-direction: column;
+    
 }
