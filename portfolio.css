@@ -32,14 +32,17 @@ html{
     justify-content: space-between;
 }
 .services {
+   
     display: inline-block;
     justify-content: space-between;
 }
 .Skills {
+    
   display:inline-block;
   justify-content: space-evenly;
 }
 .Projects {
+    
     display:inline-block;
     justify-content: space-evenly;
 }
@@ -62,27 +65,93 @@ html{
      
 }
 .homediv{
-    height: 800px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    min-height: 100vh;
     background:pink;
     color:white;
+    padding: 0 50px;
+}
+.home-content{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    color:white
+}
+.intro{
+    display: flex;
+    flex-direction: column;
+    max-width: 700px;
+    margin-right: 200px;
+}
+.name{
+    font-size: 4rem;
+    letter-spacing: 2px;
+    font-weight: 700;
+    margin-bottom: 10px;
+}
+.profession{
+    font-size: 2rem;
+    color: white;
+    margin-bottom: 20px;
+}
+.buttons{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+}
+.Myprojects{
+    display: flex;
+    flex-direction: row;
+    margin: 20px;
+    padding: 20px;
+    border: 2px solid white;
+}
+.contactme{
+    display: flex;
+    flex-direction: row;
+    margin: 20px;
+    padding: 20px;
+    border: 2px solid white;
+}
+.Downloadcv{
+    display: flex;
+    flex-direction: row;
+    margin: 20px;
+    padding: 20px;
+    border: 2px solid white;
+}
+.profile-picture{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 300px;
+    height: 300px;
+    border-radius: 50%;
+    border: 2px solid white;
 }
 a{
     text-decoration: none;
     color: white;
 }
 .skillsdiv{
+    min-height: 100vh;
     background-color:pink;
     color:white;
 }
 .servicesdiv{
+    min-height: 100vh;
     background-color:pink;
     color:white;
 }
 .projectdiv{
+    min-height: 100vh;
     background-color: pink;
     color:white;
 }
 .contactdiv{
+    
     background-color: pink;
     color:white;
 }
